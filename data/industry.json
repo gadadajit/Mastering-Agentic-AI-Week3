@@ -1,0 +1,42 @@
+[
+  {
+    "industry": "cloud infrastructure",
+    "geography": "global",
+    "publisher": "Synergy Research Group",
+    "published": "2026-10-29",
+    "period": "Q3 2026",
+    "type": "estimate",
+    "excerpt": "Synergy Research Group estimated global spending on cloud infrastructure services at USD 168 billion in Q3 2026, up 55% year over year. This measures demand across providers and does not establish any one company's market share.",
+    "url": "https://www.srgresearch.com/articles/cloud-market-growth-rate-surges-to-well-over-50-per-year-q3-revenues-reach-168-billion"
+  },
+  {
+    "industry": "semiconductor",
+    "geography": "global",
+    "publisher": "World Semiconductor Trade Statistics (WSTS)",
+    "published": "2025-02-27",
+    "period": "calendar year 2025",
+    "type": "forecast",
+    "excerpt": "WSTS February 2025 update projected global semiconductor sales growth of 11.2% for 2025. This is a historical forecast, not a current forecast, actual result, or the addressable market of a single company.",
+    "url": "https://www.wsts.org/"
+  },
+  {
+    "industry": "cloud infrastructure",
+    "geography": "global",
+    "publisher": "Synergy Research Group",
+    "published": "2025-07-31",
+    "period": "Q2 2025",
+    "type": "estimate",
+    "excerpt": "Synergy estimated worldwide cloud infrastructure services revenue at USD 98.8 billion in Q2 2025, including IaaS, PaaS and hosted private cloud. This covers one Microsoft market.",
+    "url": "https://www.srgresearch.com/articles/q2-cloud-market-nears-100-billion-milestone-and-its-still-growing-by-25-year-over-year"
+  },
+  {
+    "industry": "smartphone",
+    "geography": "global",
+    "publisher": "Counterpoint Research",
+    "published": "2025-10-15",
+    "period": "Q3 2025",
+    "type": "preliminary estimate",
+    "excerpt": "Counterpoint estimated that global smartphone unit shipments rose 4% year over year in Q3 2025. This measures units across the smartphone market.",
+    "url": "https://counterpointresearch.com/default.htm/insights/global-smartphone-market-q3-2025"
+  }
+]

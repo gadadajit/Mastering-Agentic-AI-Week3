@@ -1,0 +1,23 @@
+[
+  {
+    "ticker": "MSFT",
+    "period_end": "2025-06-30",
+    "published": "2025-07-30",
+    "document_id": "3d6d4b167a102754a2d1b4ea57224b7891d18c5699f208497b1e32e52ad2eff9",
+    "url": "https://www.microsoft.com/en-us/Investor/earnings/fy-2025-Q4/press-release-webcast"
+  },
+  {
+    "ticker": "MSFT",
+    "period_end": "2026-06-30",
+    "published": "2026-07-29",
+    "figures": {
+      "currency": "USD",
+      "revenue": 331839000000,
+      "net_income": 133749000000,
+      "diluted_eps": 17.95,
+      "operating_cash_flow": 182935000000,
+      "capex": 115948000000
+    },
+    "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q4/press-release-webcast"
+  }
+]
